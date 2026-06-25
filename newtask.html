@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Library Membership Registration Form</h1>
+    <form action ="#" method="post"></form>
+    <fieldset>
+        <legend>Personal Information</legend>
+        <label for="fname">Full Name:</label>
+        <input type="text" name="fname" id="fname" required><br><br>
+         <label for="memberid">Member Id:</label>
+        <input type="text" name="memberid" id="memberid" required><br><br>
+         <label for="email">Email:</label>
+        <input type="email" name="email" id="email" required><br><br>
+         <label for="phone">Phone:</label>
+        <input type="phone" name="phone" id="phone" required><br><br>
+         <label for="dob">Date of Birth:</label>
+        <input type="date" name="dob" id="dob" required><br><br>
+          Gender:
+            <input type="radio" name="gender" id="female" value="Female">
+            <label for="female">Female</label>
+            <input type="radio" name="gender" id="male" value="male">
+            <label for="male">male</label>
+            <input type="radio" name="gender" id="other" value="other">
+            <label for="other">other</label>
+        
+    </fieldset><br><br>
+    <fieldset>
+        <legend>Membership Information</legend>
+       <label for="membershiptype">Membership Type:</label>
+        <select name="membershiptype" id="membershiptype" required>
+            <option value="">Select a membership type</option>
+            <option value="student">Student</option>
+            <option value="faculty">Faculty</option>
+            <option value="researcher">Researcher</option>
+            <option value="generalmember">General Member</option>
+
+        </select>
+    </fieldset> <br><br>
+    <fieldset>
+        <legend>Prefered Library  Section</legend>
+         <label for="librarysection">Library Section:</label>
+        <select name="librarysection" id="librarysection" required>
+            <option value="">Select a section type</option>
+            <option value="science&technology">Science & Technology</option>
+            <option value="literature">Literature</option>
+            <option value="businessstudies">Business Studies</option>
+            <option value="history">History</option>
+            <option value="arts&culture">Arts & Culture</option>
+
+        </select>
+
+    </fieldset><br><br>
+    <fieldset>
+        <legend>Reading Preferences</legend>
+         <label for="selectbooks">Select Favorites Book Catergories:</label>
+        <select name="selectbooks" id="selectbooks" required>
+             <option value="">Select a book type</option>
+            <option value="fiction">Fiction</option>
+            <option value="nonfiction">Non-Fiction</option>
+            <option value="science">Science</option>
+            <option value="technology">Technology</option>
+            <option value="biography">Biography</option>
+            <option value="history">History</option>
+
+        </select>
+
+ 
+    </fieldset><br><br>
+     <fieldset>
+        <legend>Library Services</legend>
+         <label for="libraryservices">Select a library service:</label>
+        <select name="libraryservices" id="libraryservices" required>
+             <option value="">Select a library service</option>
+            <option value="bookborrowing">Book Borrowing</option>
+            <option value="digitallibraryaccess">Digital Library Access</option>
+            <option value="readingroom">Reading Room</option>
+            <option value="researchassistance">Research Assistance</option>
+
+        </select>
+    </fieldset><br><br>
+     <fieldset>
+            <legend>Additional Information</legend>
+           Current Address:
+           <br/>
+            <textarea id="addrress" name="addrress" row="4" cols="40"></textarea>
+            <br/>
+            <label for="phone">Emergency Contact Number:</label>
+            <input type="text" name="phone" id="phone" required>
+            <br/>
+            Reason for Joining Library:
+           <br/>
+            <textarea id="reason" name="reason" row="4" cols="40"></textarea>
+            <br/>
+            Suggestion For  Library Improvement:
+           <br/>
+            <textarea id="suggestion" name="suggestion" row="4" cols="40"></textarea>
+            <br/>
+ 
+ 
+        </fieldset> <br><br> 
+        <br/>
+        <input type="submit" value="submit">
+        <input type="reset" value="reset">
+ 
+        
+        
+    </form>
+</body>
+</html>
